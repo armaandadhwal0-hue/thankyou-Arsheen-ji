@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You Arsheen ❤️</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e7, #e8d7ff, #d6f4ff);
+      overflow: hidden;
+    }
+
+    .card {
+      width: 90%;
+      max-width: 600px;
+      padding: 45px 30px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.75);
+      border-radius: 25px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      backdrop-filter: blur(10px);
+      animation: appear 1s ease;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0 0 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    .heart {
+      font-size: 3rem;
+      animation: beat 1s infinite;
+      display: inline-block;
+    }
+
+    button {
+      border: none;
+      padding: 14px 25px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      background: #ff5c93;
+      color: white;
+      margin-top: 15px;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+
+    #extra {
+      display: none;
+      margin-top: 20px;
+      font-weight: bold;
+      color: #ff4081;
+    }
+
+    @keyframes beat {
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="heart">❤️</div>
+
+    <h1>Thank You, Arsheen!</h1>
+
+    <p>
+      Thank you for hearing all my yapping 😭😂 and, most importantly,
+      for not ignoring me the whole day while I was busy coding for GitHub.
+    </p>
+
+    <p>
+      I know I can talk a lot sometimes... okay, maybe <b>too much</b> 💀,
+      but thank you for listening anyway. I genuinely appreciate your patience,
+      your time, and you putting up with all my random talks and nonsense.
+    </p>
+
+    <button onclick="showMessage()">One More Thing 👀</button>
+
+    <p id="extra">
+      You're officially awarded the title of: 
+      🏆 "Best Listener of My Endless Yapping" 🏆<br><br>
+      Thank you, Arsheen ❤️😭
+    </p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("extra").style.display = "block";
+    }
+  </script>
+</body>
+</html>
